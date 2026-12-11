@@ -1,11 +1,11 @@
+<p align="center">
+  <img src="avatar-3d.png" width="200" alt="Dino 3D avatar" />
+</p>
+
 <h1 align="center">Hi, I'm Dino 👋</h1>
 <p align="center"><b>B.Tech CSE (AI/ML) student</b> · building strong foundations in DSA, web development and machine learning</p>
 
 ---
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
-</p>
 
 ### 🚀 About me
 - 🎓 Pursuing B.Tech in Computer Science & Engineering, specializing in **AI/ML**
