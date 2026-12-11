@@ -3,6 +3,10 @@
 
 ---
 
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+</p>
+
 ### 🚀 About me
 - 🎓 Pursuing B.Tech in Computer Science & Engineering, specializing in **AI/ML**
 - 🧠 Solving **Data Structures & Algorithms** problems in **C++** every day: arrays, strings, binary search, sorting, STL, math
